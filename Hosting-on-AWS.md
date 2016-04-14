@@ -1,6 +1,7 @@
 # Steps
 * Fire up instance / server on ec2
 * Add ec2 instance 
+* SSH onto machine (if you've used ubuntu , default user is ubuntu). You should have the PEM key.
 * Install git inside machine
 * Git clone repo into /var/www , this is default place to host website
 * Install web server (nginx) `apt-get update` before installing then `apt-get install nginx`
