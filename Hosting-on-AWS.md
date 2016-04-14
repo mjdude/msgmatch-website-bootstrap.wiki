@@ -16,4 +16,4 @@
 * vim default 
 * Look for root variable and change to var/www
 * save in vim 
-* restart nginix , in ubuntu it is sudo service restart nginx
+* restart nginix , in ubuntu it is `sudo service restart nginx`
