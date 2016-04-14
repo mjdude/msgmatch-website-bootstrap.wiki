@@ -5,8 +5,8 @@
 * Git clone repo into /var/www , this is default place to host website
 * Install web server (nginx) `apt-get update` before installing then `apt-get install nginx`
 * Update security group for instance in aws to allow traffic
-** inbound : http , https, icmp, ssh (anywhere)
-** outbound: all
+    * Inbound : http , https, icmp, ssh (anywhere)
+    * Outbound: all
 * Check it works by going to public IP and viewing the nginx default page
 * Edit nginx config file to point to your website
 * Try vim /etc/nginx/nginx.conf , read the code
