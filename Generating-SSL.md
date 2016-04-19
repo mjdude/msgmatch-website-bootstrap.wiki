@@ -29,15 +29,17 @@
 >    Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
 >    Donating to EFF:                    https://eff.org/donate-le
 
-* move to folder with certs : cd /etc/letsencrypt/live/msgmatch.com/
-* copy privkey.pem and fullchain.pem , you can do this by "cat fullchain" and copying contents into text editor
+* Move to folder with certs : cd /etc/letsencrypt/live/msgmatch.com/
+* Copy privkey.pem and fullchain.pem , you can do this by "cat fullchain" and copying contents into text editor
 * Add the ssl certs to your repo 
-* rename fullchain to server.cert
-* rename privkey.pem to server.key
-* re assign the ip to the main instance
+* Rename fullchain to server.cert (this is optional)
+* Rename privkey.pem to server.key (this is optional)
+* Re-assign the ip to the main instance
 * Update the repo 
-* update nginx in cd /etc/nginx/ 
-* use this guide to update: [LetsEncrypt & Nginx ](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04)
-* restart nginx
-* test that it works in chrome
-* then destroy the temp instance in aws if it does work
+* Update nginx in cd /etc/nginx/ . You have multiple options.
+    * you can put all the updates in nginx.conf
+    * or you can follow the guide below and put the changes in /etc/nginx/sites-avaliable/default
+* Use this guide to update: [LetsEncrypt & Nginx ](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04)
+* Testart nginx with `$service nginx reload` , if there are any problems you can debug nginx with `$nginx -t`
+* Test that it works in chrome
+* Now destroy the temp instance in aws if it does work
