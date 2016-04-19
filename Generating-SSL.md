@@ -32,6 +32,8 @@
 * move to folder with certs : cd /etc/letsencrypt/live/msgmatch.com/
 * copy privkey.pem and fullchain.pem , you can do this by "cat fullchain" and copying contents into text editor
 * Add the ssl certs to your repo 
+* rename fullchain to server.cert
+* rename privkey.pem to server.key
 * re assign the ip to the main instance
 * Update the repo 
 * update nginx
