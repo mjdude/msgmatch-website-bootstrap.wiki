@@ -36,6 +36,7 @@
 * rename privkey.pem to server.key
 * re assign the ip to the main instance
 * Update the repo 
-* update nginx
+* update nginx in cd /etc/nginx/ 
+* restart nginx
 * test that it works in chrome
 * then destroy the temp instance in aws if it does work
