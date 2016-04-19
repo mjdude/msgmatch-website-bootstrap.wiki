@@ -10,6 +10,7 @@
 * You should have a letsencrypt folder, cd into folder
 * then run : user@webserver:~$ ./letsencrypt-auto certonly --standalone --email admin@msgmatch.com -d msgmatch.com -d www.msgmatch.com
 * Agree to the terms and you should see the following output : 
+
 > IMPORTANT NOTES:
 >  - Congratulations! Your certificate and chain have been saved at
 >    /etc/letsencrypt/live/msgmatch.com/fullchain.pem. Your cert will
@@ -26,6 +27,7 @@
 
 >    Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
 >    Donating to EFF:                    https://eff.org/donate-le
+
 * Move to folder with certs : cd /etc/letsencrypt/live/msgmatch.com/
 * Copy privkey.pem and fullchain.pem , you can do this by "cat fullchain" and copying contents into text editor
 * Add the ssl certs to your repo 
