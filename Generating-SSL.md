@@ -37,6 +37,7 @@
 * re assign the ip to the main instance
 * Update the repo 
 * update nginx in cd /etc/nginx/ 
+* use this guide to update: [LetsEncrypt & Nginx ](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04)
 * restart nginx
 * test that it works in chrome
 * then destroy the temp instance in aws if it does work
